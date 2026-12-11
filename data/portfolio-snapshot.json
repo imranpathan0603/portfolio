@@ -2971,8 +2971,8 @@
   },
   "syncStatus": {
     "mode": "live-github",
-    "lastSyncedAt": "2026-12-11T18:56:13.106Z",
-    "githubRateRemaining": 20,
+    "lastSyncedAt": "2026-12-11T18:56:48.689Z",
+    "githubRateRemaining": 1,
     "githubRateLimit": 60,
     "contentSource": "local-starter-content",
     "contentRepoSlug": null,
