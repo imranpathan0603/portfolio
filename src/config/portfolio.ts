@@ -19,7 +19,9 @@ export function getPortfolioConfig(): PortfolioConfig {
   return {
     githubUsername: process.env.GITHUB_USERNAME?.trim() || "imranpathan0603",
     githubToken: process.env.GITHUB_TOKEN?.trim() || undefined,
-    contentRepo: process.env.GITHUB_CONTENT_REPO?.trim() || undefined,
+    contentRepo:
+      process.env.GITHUB_CONTENT_REPO?.trim() ||
+      "imranpathan0603/portfolio-content",
     contentBranch: process.env.GITHUB_CONTENT_BRANCH?.trim() || "main",
     contentPath: process.env.GITHUB_CONTENT_PATH?.trim() || "",
     webhookSecret: process.env.GITHUB_WEBHOOK_SECRET?.trim() || undefined,
@@ -41,8 +43,14 @@ export function getPortfolioConfig(): PortfolioConfig {
     resumeUrl:
       process.env.PORTFOLIO_RESUME_URL?.trim() ||
       "https://drive.google.com/file/d/1EjGCBtYMz8m_qc3SXLDl_IbMAVMYGkfY/view?usp=drive_link",
-    // Exclude the GitHub profile README repo & known empty fork clutter if desired
-    excludedRepos: new Set(["imranpathan0603", "claw-code", "Project-Ideas", "scope-builder-widget"]),
+    // Exclude profile README, separate content CMS repo, and empty/unrelated forks
+    excludedRepos: new Set([
+      "imranpathan0603",
+      "portfolio-content",
+      "claw-code",
+      "Project-Ideas",
+      "scope-builder-widget",
+    ]),
   };
 }
 

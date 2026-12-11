@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import readline from "node:readline/promises";
@@ -41,9 +42,7 @@ async function main() {
         (k) => k.toLowerCase() === rawType.trim().toLowerCase()
       ) || "Blog";
 
-    const title =
-      getArg("--title") ||
-      (await rl.question("Article title: "));
+    const title = getArg("--title") || (await rl.question("Article title: "));
 
     if (!title.trim()) {
       console.error("Title is required.");
@@ -65,7 +64,8 @@ async function main() {
       (await rl.question("Status [published | draft] (default: published): ")) ||
       "published";
 
-    const status = rawStatus.trim().toLowerCase() === "draft" ? "draft" : "published";
+    const status =
+      rawStatus.trim().toLowerCase() === "draft" ? "draft" : "published";
     const slug = slugify(title);
     const today = new Date().toISOString().slice(0, 10);
     const tags = rawTags
@@ -75,8 +75,14 @@ async function main() {
       .join(", ");
 
     const folder = FOLDER_BY_TYPE[normalizedType];
-    const targetDir =
-      getArg("--dir") || path.join(process.cwd(), "content", folder);
+    const siblingContentRepo = path.resolve(process.cwd(), "..", "portfolio-content");
+    const useLocalOnly = process.argv.includes("--local");
+    const defaultRoot =
+      !useLocalOnly && existsSync(siblingContentRepo)
+        ? siblingContentRepo
+        : path.join(process.cwd(), "content");
+
+    const targetDir = getArg("--dir") || path.join(defaultRoot, folder);
     const targetFile = path.join(targetDir, `${slug}.md`);
 
     const bodyTemplate =
@@ -102,6 +108,11 @@ ${bodyTemplate}`;
     await fs.writeFile(targetFile, markdown, "utf8");
     console.log(`\nCreated ${normalizedType}: ${targetFile}`);
     console.log(`Status: ${status}`);
+    if (defaultRoot === siblingContentRepo && !getArg("--dir")) {
+      console.log(
+        `\nNext step to publish live:\n  npm run publish:content -- "${title.trim()}"`
+      );
+    }
   } finally {
     rl.close();
   }

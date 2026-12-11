@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "tsc -p tsconfig.test.json && node --test tests/run-unit.cjs",
-    "new:article": "node scripts/new-article.mjs"
+    "new:article": "node scripts/new-article.mjs",
+    "publish:content": "powershell -ExecutionPolicy Bypass -File scripts/publish-content.ps1"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

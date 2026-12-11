@@ -202,11 +202,18 @@ export function ContentSections({
             <div className="border-2 border-[#12112b] bg-[#fdf7ea] p-4 font-mono text-xs text-[#4d3f72] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span>
                 Content Repository Mode:{" "}
-                <strong>
-                  {contentRepoSlug
-                    ? `GitHub (${contentRepoSlug})`
-                    : "Local Starter Markdown (/content) — ready for GITHUB_CONTENT_REPO"}
-                </strong>
+                {contentRepoSlug ? (
+                  <a
+                    href={`https://github.com/${contentRepoSlug}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-[#25857f] underline underline-offset-4 hover:text-[#d86210]"
+                  >
+                    GitHub ({contentRepoSlug}) ↗
+                  </a>
+                ) : (
+                  <strong>Local Starter Markdown (/content)</strong>
+                )}
               </span>
               <span>Drafts (`status: draft`) are strictly filtered out.</span>
             </div>
