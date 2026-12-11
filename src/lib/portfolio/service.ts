@@ -65,7 +65,7 @@ function buildProfile(user?: GitHubUserResponse | null): PortfolioProfile {
     leetcodeUrl: cfg.leetcodeUrl,
     resumeUrl:
       user?.blog && user.blog.startsWith("http") ? user.blog : cfg.resumeUrl,
-    avatarUrl: "/images/imran-avatar.jpg",
+    avatarUrl: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/imran-avatar.jpg`,
     bio: user?.bio ?? GROUNDED_PROFILE_BASE.shortIntro,
     publicReposCount: user?.public_repos ?? 0,
     followersCount: user?.followers ?? 0,

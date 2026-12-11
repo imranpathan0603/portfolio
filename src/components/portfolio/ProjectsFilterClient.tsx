@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Search } from "lucide-react";
 import { ProjectCard } from "@/components/portfolio/ProjectCard";
 import type { DiscoveredProject, ProjectCategory } from "@/lib/types";
@@ -8,16 +9,20 @@ import type { DiscoveredProject, ProjectCategory } from "@/lib/types";
 interface ProjectsFilterClientProps {
   projects: DiscoveredProject[];
   categories: { name: ProjectCategory; count: number }[];
-  initialCategory?: string;
 }
 
 export function ProjectsFilterClient({
   projects,
   categories,
-  initialCategory = "ALL",
 }: ProjectsFilterClientProps) {
-  const [selectedCategory, setSelectedCategory] = useState<string>(initialCategory);
+  const searchParams = useSearchParams();
+  const urlCategory = searchParams.get("category") || "ALL";
+  const [selectedCategory, setSelectedCategory] = useState<string>(urlCategory);
   const [query, setQuery] = useState("");
+
+  useEffect(() => {
+    setSelectedCategory(urlCategory);
+  }, [urlCategory]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();

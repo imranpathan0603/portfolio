@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
@@ -14,12 +15,7 @@ export const metadata: Metadata = {
     "Problem-solving writeups, technical blogs, test case matrices, and implementation guides.",
 };
 
-export default async function ArticlesPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ type?: string }>;
-}) {
-  const params = await searchParams;
+export default async function ArticlesPage() {
   const data = await getPortfolioData();
 
   return (
@@ -50,10 +46,15 @@ export default async function ArticlesPage({
             </p>
           </div>
 
-          <ArticlesFilterClient
-            articles={data.articles}
-            initialType={params.type || "ALL"}
-          />
+          <Suspense
+            fallback={
+              <div className="retro-window p-6 font-mono text-sm">
+                Loading knowledge base...
+              </div>
+            }
+          >
+            <ArticlesFilterClient articles={data.articles} />
+          </Suspense>
         </div>
       </main>
 

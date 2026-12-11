@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
@@ -14,12 +15,7 @@ export const metadata: Metadata = {
     "All public engineering projects automatically discovered from Imran Pathan's GitHub repositories.",
 };
 
-export default async function ProjectsPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ category?: string }>;
-}) {
-  const params = await searchParams;
+export default async function ProjectsPage() {
   const data = await getPortfolioData();
 
   return (
@@ -52,11 +48,18 @@ export default async function ProjectsPage({
             </div>
           </div>
 
-          <ProjectsFilterClient
-            projects={data.projects}
-            categories={data.categories}
-            initialCategory={params.category || "ALL"}
-          />
+          <Suspense
+            fallback={
+              <div className="retro-window p-6 font-mono text-sm">
+                Loading project filters...
+              </div>
+            }
+          >
+            <ProjectsFilterClient
+              projects={data.projects}
+              categories={data.categories}
+            />
+          </Suspense>
         </div>
       </main>
 

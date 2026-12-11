@@ -1,0 +1,66 @@
+name: Sync & Deploy Portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Auto-sync new GitHub repositories, README updates, and content articles every 4 hours
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [content-updated]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Configure GitHub Pages metadata
+        uses: actions/configure-pages@v5
+
+      - name: Sync GitHub CMS & Build Static Portfolio
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: imranpathan0603
+          GITHUB_CONTENT_REPO: imranpathan0603/portfolio-content
+          GITHUB_CONTENT_BRANCH: main
+          GITHUB_PAGES: "true"
+          NEXT_PUBLIC_BASE_PATH: "/portfolio"
+          PORTFOLIO_SITE_URL: "https://imranpathan0603.github.io/portfolio"
+        run: npm run build:pages
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

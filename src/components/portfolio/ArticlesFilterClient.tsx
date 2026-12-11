@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { Win95Window } from "@/components/retro/Win95Window";
 import type { ContentArticle } from "@/lib/types";
 
 interface ArticlesFilterClientProps {
   articles: ContentArticle[];
-  initialType?: string;
 }
 
 const CONTENT_TYPES = [
@@ -20,11 +20,14 @@ const CONTENT_TYPES = [
   "Case Study",
 ];
 
-export function ArticlesFilterClient({
-  articles,
-  initialType = "ALL",
-}: ArticlesFilterClientProps) {
-  const [selectedType, setSelectedType] = useState(initialType);
+export function ArticlesFilterClient({ articles }: ArticlesFilterClientProps) {
+  const searchParams = useSearchParams();
+  const urlType = searchParams.get("type") || "ALL";
+  const [selectedType, setSelectedType] = useState(urlType);
+
+  useEffect(() => {
+    setSelectedType(urlType);
+  }, [urlType]);
 
   const filtered = useMemo(() => {
     if (selectedType === "ALL") return articles;

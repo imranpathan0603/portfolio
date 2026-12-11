@@ -9,6 +9,11 @@ import { getPortfolioData } from "@/lib/portfolio/service";
 
 export const revalidate = 300;
 
+export async function generateStaticParams() {
+  const data = await getPortfolioData();
+  return data.articles.map((a) => ({ slug: a.slug }));
+}
+
 export async function generateMetadata({
   params,
 }: {
