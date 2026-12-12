@@ -11,6 +11,7 @@ if (-not (Test-Path $contentRepo)) {
 
 Push-Location $contentRepo
 try {
+  node -e "const fs=require('fs'),p=require('path'),f=[];function w(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name.startsWith('.')||e.name.startsWith('_'))continue;const u=p.join(d,e.name);if(e.isDirectory())w(u);else if(/\.mdx?$/i.test(e.name)&&e.name.toLowerCase()!=='readme.md')f.push(u.split(p.sep).join('/'));}}w('.');f.sort();fs.writeFileSync('content-index.json',JSON.stringify({files:f},null,2)+'\n');"
   git add .
   $status = git status --porcelain
   if (-not $status) {

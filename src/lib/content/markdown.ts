@@ -98,6 +98,13 @@ export async function parseContentMarkdown(
   const parsed = matter(rawMarkdown);
   const data = parsed.data as Record<string, unknown>;
 
+  if (
+    !parsed.content.trim() &&
+    !(typeof data.title === "string" && data.title.trim())
+  ) {
+    return null;
+  }
+
   const rawStatus =
     typeof data.status === "string" ? data.status.trim().toLowerCase() : "published";
   if (rawStatus === "draft") {

@@ -181,8 +181,19 @@ export async function getPortfolioData(options?: {
     const snapshot = await readSnapshotFile<PortfolioData>();
     if (snapshot) {
       const freshConfigProfile = buildProfile(null);
+      const freshContent = await syncContentRepository(client, {
+        contentRepo: cfg.contentRepo,
+        contentBranch: cfg.contentBranch,
+        contentPath: cfg.contentPath,
+      });
+      const articles =
+        freshContent.contentSource === "github-content-repo"
+          ? freshContent.articles
+          : snapshot.articles;
+
       return {
         ...snapshot,
+        articles,
         profile: {
           ...freshConfigProfile,
           ...snapshot.profile,
@@ -199,6 +210,8 @@ export async function getPortfolioData(options?: {
         syncStatus: {
           ...snapshot.syncStatus,
           mode: "snapshot-fallback",
+          contentSource: freshContent.contentSource,
+          contentRepoSlug: freshContent.contentRepoSlug,
           warnings: [
             `GitHub API unavailable (${message}); serving last verified snapshot.`,
           ],
@@ -207,7 +220,7 @@ export async function getPortfolioData(options?: {
     }
 
     const fallbackContent = await syncContentRepository(client, {
-      contentRepo: undefined,
+      contentRepo: cfg.contentRepo,
       contentBranch: cfg.contentBranch,
       contentPath: cfg.contentPath,
     });
@@ -237,7 +250,7 @@ export async function getPortfolioData(options?: {
         githubRateRemaining: null,
         githubRateLimit: null,
         contentSource: fallbackContent.contentSource,
-        contentRepoSlug: null,
+        contentRepoSlug: fallbackContent.contentRepoSlug,
         warnings: [
           `Unable to reach GitHub API (${message}). Configure GITHUB_TOKEN or retry shortly.`,
         ],

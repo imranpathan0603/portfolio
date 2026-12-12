@@ -15,7 +15,7 @@
     "resumeUrl": "https://drive.google.com/file/d/1EjGCBtYMz8m_qc3SXLDl_IbMAVMYGkfY/view?usp=drive_link",
     "avatarUrl": "/images/imran-avatar.jpg",
     "bio": "Java & Spring Boot Developer | Curious learner | Believe in building meaningful solutions.",
-    "publicReposCount": 26,
+    "publicReposCount": 28,
     "followersCount": 1,
     "education": [
       {
@@ -56,15 +56,12 @@
       "category": "AI & Intelligent Systems",
       "tags": [
         "TypeScript",
-        "CSS",
         "PostgreSQL",
         "Supabase",
         "OSRM Routing"
       ],
       "languages": {
-        "TypeScript": 57219,
-        "CSS": 1455,
-        "JavaScript": 275
+        "TypeScript": 99328
       },
       "primaryLanguage": "TypeScript",
       "githubUrl": "https://github.com/imranpathan0603/tripflow-ai",
@@ -83,7 +80,6 @@
         "keyFeatures": [],
         "techStack": [
           "TypeScript",
-          "CSS",
           "PostgreSQL",
           "Supabase",
           "OSRM Routing"
@@ -100,7 +96,7 @@
       "pushedAt": "2026-08-10T05:09:02Z",
       "createdAt": "2026-08-10T05:02:09Z",
       "featured": true,
-      "featuredScore": 115
+      "featuredScore": 112
     },
     {
       "slug": "pdf-reader-function",
@@ -119,7 +115,7 @@
         "Zoho Creator"
       ],
       "languages": {
-        "Python": 37198589,
+        "Python": 37175877,
         "C++": 3675758,
         "C": 1659694,
         "JavaScript": 43970,
@@ -172,7 +168,7 @@
         ]
       },
       "updatedAt": "2026-10-09T12:29:04Z",
-      "pushedAt": "2026-12-08T18:56:53Z",
+      "pushedAt": "2026-12-12T11:13:48Z",
       "createdAt": "2026-10-09T07:22:48Z",
       "featured": true,
       "featuredScore": 110
@@ -257,18 +253,15 @@
       "category": "Zoho & Business Automation",
       "tags": [
         "JavaScript",
-        "CSS",
-        "HTML",
         "Express.js",
         "Zoho Embedded SDK",
         "Zoho CRM",
         "Zoho WorkDrive",
-        "Claude AI"
+        "Claude AI",
+        "jsPDF"
       ],
       "languages": {
-        "JavaScript": 68645,
-        "CSS": 13437,
-        "HTML": 9791
+        "JavaScript": 1710080
       },
       "primaryLanguage": "JavaScript",
       "githubUrl": "https://github.com/imranpathan0603/AutoMOMGeneratorForCRM",
@@ -290,8 +283,6 @@
         "keyFeatures": [],
         "techStack": [
           "JavaScript",
-          "CSS",
-          "HTML",
           "Express.js",
           "Zoho Embedded SDK",
           "Zoho CRM",
@@ -375,16 +366,11 @@
       "category": "Full Stack Applications",
       "tags": [
         "TypeScript",
-        "CSS",
-        "HTML",
         "Angular",
         "Express.js"
       ],
       "languages": {
-        "TypeScript": 83914,
-        "CSS": 51557,
-        "HTML": 37993,
-        "SCSS": 435
+        "TypeScript": 34802688
       },
       "primaryLanguage": "TypeScript",
       "githubUrl": "https://github.com/imranpathan0603/apnacolorbeta",
@@ -403,8 +389,6 @@
         "keyFeatures": [],
         "techStack": [
           "TypeScript",
-          "CSS",
-          "HTML",
           "Angular",
           "Express.js"
         ],
@@ -415,7 +399,7 @@
       "pushedAt": "2025-11-26T07:49:54Z",
       "createdAt": "2025-11-15T05:52:36Z",
       "featured": true,
-      "featuredScore": 105
+      "featuredScore": 99
     },
     {
       "slug": "onlinefoodorderingsystem",
@@ -432,7 +416,7 @@
         "JWT"
       ],
       "languages": {
-        "Java": 34890
+        "Java": 29696
       },
       "primaryLanguage": "Java",
       "githubUrl": "https://github.com/imranpathan0603/OnlineFoodOrderingSystem",
@@ -469,94 +453,60 @@
       "featuredScore": 93
     },
     {
-      "slug": "easynotes",
-      "name": "Easynotes",
-      "displayName": "Easynotes",
-      "description": "e plateform for sharing notes and access them",
-      "category": "Backend & APIs",
+      "slug": "portfolio",
+      "name": "portfolio",
+      "displayName": "portfolio",
+      "description": "Imran Pathan — GitHub-Driven Retro Developer Portfolio A GitHub-powered developer portfolio built with Next.js 15 (App Router), TypeScript, Tailwind C",
+      "category": "Zoho & Business Automation",
       "tags": [
-        "Java",
-        "HTML",
-        "CSS"
+        "TypeScript",
+        "JavaScript",
+        "CSS",
+        "PowerShell",
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Spring Boot"
       ],
       "languages": {
-        "Java": 38996,
-        "HTML": 25887,
-        "CSS": 5246
+        "TypeScript": 164600,
+        "JavaScript": 11527,
+        "CSS": 6057,
+        "PowerShell": 925
       },
-      "primaryLanguage": "Java",
-      "githubUrl": "https://github.com/imranpathan0603/Easynotes",
+      "primaryLanguage": "TypeScript",
+      "githubUrl": "https://github.com/imranpathan0603/portfolio",
       "liveDemoUrl": null,
       "screenshots": [],
       "stars": 0,
       "forks": 0,
       "isFork": false,
       "hasReadme": true,
-      "readmeExcerpt": "📚 EasyNotes – Digital Notes Sharing Platform EasyNotes is a web-based platform that enables students to upload, share, search, and download academic notes in PDF format. It provides a centralized and secure repository f",
-      "readmeHtml": "<p>📚 EasyNotes – Digital Notes Sharing Platform</p>\n<p>EasyNotes is a web-based platform that enables students to upload, share, search, and download academic notes in PDF format. It provides a centralized and secure repository for study materials, helping students save time and collaborate easily.</p>\n<p>🚀 Features</p>\n<p>🔐 User Authentication – Sign up &#x26; login to access personal accounts</p>\n<p>📤 Upload Notes (PDF) – Only registered users can upload</p>\n<p>🔎 Smart Search – Find notes using subjects or keywords</p>\n<p>📥 Download Anytime – Access offline study material</p>\n<p>🤝 Collaboration – Share knowledge across departments</p>\n<p>🛠️ Tech Stack\n🎨 Frontend</p>\n<p>HTML – Structure</p>\n<p>CSS – Styling</p>\n<p>JavaScript – Interactivity</p>\n<p>🧠 Backend</p>\n<p>Java – Core logic</p>\n<p>JDBC – DB connectivity</p>\n<p>SQL – Data storage &#x26; retrieval</p>\n<p>🗃️ Database</p>\n<p>Oracle SQL Developer</p>\n<p>🔧 Development Tools</p>\n<p>Eclipse IDE</p>\n<p>Apache Tomcat (Server)</p>\n<p>🎯 Project Purpose</p>\n<p>Students often struggle with scattered notes, slow searching, and no proper sharing system.\nEasyNotes solves this by offering a central hub for well-organized study materials, improving accessibility and collaboration.</p>\n<p>💡 Why EasyNotes?</p>\n<p>✔ Centralized note storage\n✔ Fast search &#x26; filter system\n✔ Secure uploading (only registered users)\n✔ Enhances learning &#x26; knowledge sharing\n✔ Scalable, user-friendly, and efficient</p>",
+      "readmeExcerpt": "Imran Pathan — GitHub-Driven Retro Developer Portfolio A GitHub-powered developer portfolio built with Next.js 15 (App Router), TypeScript, Tailwind CSS, and Markdown, designed in a Retro 90s / Windows 95 Web Aesthetic. ",
+      "readmeHtml": "<h1>Imran Pathan — GitHub-Driven Retro Developer Portfolio</h1>\n<p>A GitHub-powered developer portfolio built with <strong>Next.js 15 (App Router), TypeScript, Tailwind CSS, and Markdown</strong>, designed in a <strong>Retro 90s / Windows 95 Web Aesthetic</strong>.</p>\n<hr>\n<h2>How GitHub Controls This Portfolio (Zero Manual Frontend Edits)</h2>\n<h3>1. Automatic Project Discovery (<code>GITHUB_USERNAME</code>)</h3>\n<p>Every public, non-archived repository under <code>GITHUB_USERNAME</code> (default: <code>imranpathan0603</code>) is automatically discovered via the GitHub API:</p>\n<ul>\n<li>Extracts repository metadata, languages, topics, live demo URL (<code>homepage</code> or deployment URL in <code>README.md</code>), and screenshots.</li>\n<li>Parses <code>README.md</code> sections (<code>Overview</code>, <code>Problem</code>, <code>Solution</code>, <code>Features</code>, <code>Architecture</code>, <code>Challenges</code>) without inventing unsupported details.</li>\n<li>Categorizes each project automatically into engineering domains (<code>Zoho &#x26; Business Automation</code>, <code>AI &#x26; Intelligent Systems</code>, <code>Full Stack Applications</code>, <code>Backend &#x26; APIs</code>, <code>Developer Tools &#x26; Utilities</code>).</li>\n</ul>\n<h3>2. Automatic Evidence-Based Skills (<code>src/lib/skills/extractor.ts</code>)</h3>\n<p>Skills are derived from repository languages, dependency manifests (<code>package.json</code>, <code>pom.xml</code>, <code>requirements.txt</code>), config files (<code>plugin-manifest.json</code>, <code>catalyst.json</code>, <code>Dockerfile</code>, <code>render.yaml</code>), and README evidence—never fabricated percentages.</p>\n<h3>3. Separate Markdown Content Repository (<code>GITHUB_CONTENT_REPO</code>)</h3>\n<p>Create a separate public repository (e.g. <code>imranpathan0603/portfolio-content</code>) and set:</p>\n<pre><code class=\"language-env\">GITHUB_CONTENT_REPO=imranpathan0603/portfolio-content\nGITHUB_CONTENT_BRANCH=main\n</code></pre>\n<p>Push <code>.md</code> files with frontmatter:</p>\n<pre><code class=\"language-markdown\">---\ntitle: \"Your Article Title\"\nslug: \"your-article-slug\"\ndescription: \"Short summary shown on cards.\"\ncategory: \"Backend Engineering\"\ntags: [\"Java\", \"Spring Boot\"]\npublishedAt: \"2026-12-11\"\nupdatedAt: \"2026-12-11\"\ncontentType: \"Problem Solving\" # Blog | Test Case | Problem Solving | Technical Guide | Case Study\n<span class=\"hljs-section\">status: \"published\" # Use \"draft\" to keep unpublished\n---</span>\n</code></pre>\n<p>Until <code>GITHUB_CONTENT_REPO</code> is configured, starter articles from <code>/content</code> are served automatically.</p>\n<h3>4. Synchronization &#x26; Webhooks (<code>/api/github/sync</code>)</h3>\n<ul>\n<li><strong>ISR + ETag Cache:</strong> Pages revalidate every <code>PORTFOLIO_CACHE_TTL_SECONDS</code> (default <code>300s</code>), and GitHub requests use <code>If-None-Match</code> ETags so <code>304 Not Modified</code> responses do not consume core rate-limit quota.</li>\n<li><strong>Instant Webhook Sync:</strong> Configure a GitHub Webhook on your repositories pointing to <code>POST /api/github/sync</code> with <code>GITHUB_WEBHOOK_SECRET</code> (HMAC SHA-256).</li>\n<li><strong>Graceful Degradation:</strong> If GitHub is rate-limited or unreachable, the app falls back to cached data or <code>data/portfolio-snapshot.json</code>.</li>\n</ul>\n<hr>\n<h2>Local Development</h2>\n<pre><code class=\"language-bash\"><span class=\"hljs-built_in\">cp</span> .env.example .env.local\nnpm install\nnpm run dev\n</code></pre>\n<p>Open <code>http://localhost:3000</code>.</p>",
       "presentation": {
-        "overview": "e plateform for sharing notes and access them",
+        "overview": "Imran Pathan — GitHub-Driven Retro Developer Portfolio A GitHub-powered developer portfolio built with Next.js 15 (App Router), TypeScript, Tailwind CSS, and Markdown, designed in a Retro 90s / Windows 95 Web Aesthetic. --- How GitHub Controls This Portfolio (Zero Manual Frontend Edits) 1. Automatic Project Discovery (",
         "problemStatement": null,
         "solution": null,
         "keyFeatures": [],
         "techStack": [
-          "Java",
-          "HTML",
-          "CSS"
-        ],
-        "technicalHighlights": [],
-        "challengesAndSolutions": []
-      },
-      "updatedAt": "2025-11-30T19:01:15Z",
-      "pushedAt": "2025-11-30T19:01:12Z",
-      "createdAt": "2025-11-30T18:51:18Z",
-      "featured": true,
-      "featuredScore": 69
-    },
-    {
-      "slug": "todo-list-manager",
-      "name": "Todo-list-manager",
-      "displayName": "Todo list manager",
-      "description": " A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript   It includes advanced features like drag & drop sorting, persistent dark mode, and localStorage support.",
-      "category": "Developer Tools & Utilities",
-      "tags": [
-        "JavaScript",
-        "CSS",
-        "HTML"
-      ],
-      "languages": {
-        "JavaScript": 6817,
-        "CSS": 5164,
-        "HTML": 905
-      },
-      "primaryLanguage": "JavaScript",
-      "githubUrl": "https://github.com/imranpathan0603/Todo-list-manager",
-      "liveDemoUrl": null,
-      "screenshots": [],
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "hasReadme": true,
-      "readmeExcerpt": "Todo-list-manager A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript It includes advanced features like drag &amp; drop sorting, persistent dark mode, and localStorage support.",
-      "readmeHtml": "<h1>Todo-list-manager</h1>\n<p>A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript   It includes advanced features like drag &#x26; drop sorting, persistent dark mode, and localStorage support.</p>\n<hr>\n<h2>Business Logic Workflow</h2>\n<p>1️⃣ User enters a task → Stored in array &#x26; localStorage<br>\n2️⃣ DOM updates the UI immediately<br>\n3️⃣ User actions (edit/delete/complete) update both array &#x26; UI<br>\n4️⃣ Drag-drop sorting also updates array and storage<br>\n5️⃣ Reload page → exact same state restored</p>\n<hr>\n<h2>Learning Outcomes</h2>\n<p>✔ Deep understanding of DOM manipulation<br>\n✔ State &#x26; UI synchronization<br>\n✔ Local storage usage<br>\n✔ Clean modular architecture<br>\n✔ Event handling (click, input, keydown, drag events)<br>\n✔ Dark mode implementation</p>\n<hr>\n<h2>Future Enhancements</h2>\n<ul>\n<li>Search tasks</li>\n<li>Sort by completed or priority</li>\n<li>Due date reminders</li>\n<li>Cloud sync with Backend/Firebase</li>\n<li>Animations for reorder &#x26; delete</li>\n<li>PWA (Installable on phone/desktop)</li>\n</ul>\n<hr>\n<h2>How to Run the Project</h2>\n<p>1️Download the project or clone it:</p>\n<pre><code class=\"language-bash\">git <span class=\"hljs-built_in\">clone</span> https://github.com/imranpathan0603/todo-list-manager.git\n</code></pre>",
-      "presentation": {
-        "overview": " A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript   It includes advanced features like drag & drop sorting, persistent dark mode, and localStorage support.",
-        "problemStatement": null,
-        "solution": "1️⃣ User enters a task → Stored in array & localStorage 2️⃣ DOM updates the UI immediately 3️⃣ User actions (edit/delete/complete) update both array & UI 4️⃣ Drag-drop sorting also updates array and storage 5️⃣ Reload page → exact same state restored ---",
-        "keyFeatures": [],
-        "techStack": [
+          "TypeScript",
           "JavaScript",
           "CSS",
-          "HTML"
+          "PowerShell",
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "Spring Boot"
         ],
         "technicalHighlights": [],
         "challengesAndSolutions": []
       },
-      "updatedAt": "2025-11-26T06:42:23Z",
-      "pushedAt": "2025-11-26T06:42:20Z",
-      "createdAt": "2025-11-24T18:26:14Z",
+      "updatedAt": "2026-12-11T19:05:20Z",
+      "pushedAt": "2026-12-11T19:41:13Z",
+      "createdAt": "2026-12-11T19:01:42Z",
       "featured": true,
-      "featuredScore": 69
+      "featuredScore": 85
     },
     {
       "slug": "apnacolor",
@@ -570,7 +520,7 @@
         "Spring Boot"
       ],
       "languages": {
-        "Java": 50180
+        "Java": 28672
       },
       "primaryLanguage": "Java",
       "githubUrl": "https://github.com/imranpathan0603/apnacolor",
@@ -604,51 +554,82 @@
       "featuredScore": 64
     },
     {
-      "slug": "sales-order-creation-widget",
-      "name": "Sales_Order_Creation_widget",
-      "displayName": "Sales Order Creation widget",
-      "description": "Zoho Books widget",
-      "category": "Zoho & Business Automation",
+      "slug": "easynotes",
+      "name": "Easynotes",
+      "displayName": "Easynotes",
+      "description": "e plateform for sharing notes and access them",
+      "category": "Backend & APIs",
       "tags": [
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "Zoho Books"
+        "Java"
       ],
       "languages": {
-        "JavaScript": 233248,
-        "CSS": 51867,
-        "HTML": 38930
+        "Java": 4933632
       },
-      "primaryLanguage": "JavaScript",
-      "githubUrl": "https://github.com/imranpathan0603/Sales_Order_Creation_widget",
+      "primaryLanguage": "Java",
+      "githubUrl": "https://github.com/imranpathan0603/Easynotes",
       "liveDemoUrl": null,
       "screenshots": [],
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "hasReadme": false,
-      "readmeExcerpt": null,
-      "readmeHtml": null,
+      "hasReadme": true,
+      "readmeExcerpt": "📚 EasyNotes – Digital Notes Sharing Platform EasyNotes is a web-based platform that enables students to upload, share, search, and download academic notes in PDF format. It provides a centralized and secure repository f",
+      "readmeHtml": "<p>📚 EasyNotes – Digital Notes Sharing Platform</p>\n<p>EasyNotes is a web-based platform that enables students to upload, share, search, and download academic notes in PDF format. It provides a centralized and secure repository for study materials, helping students save time and collaborate easily.</p>\n<p>🚀 Features</p>\n<p>🔐 User Authentication – Sign up &#x26; login to access personal accounts</p>\n<p>📤 Upload Notes (PDF) – Only registered users can upload</p>\n<p>🔎 Smart Search – Find notes using subjects or keywords</p>\n<p>📥 Download Anytime – Access offline study material</p>\n<p>🤝 Collaboration – Share knowledge across departments</p>\n<p>🛠️ Tech Stack\n🎨 Frontend</p>\n<p>HTML – Structure</p>\n<p>CSS – Styling</p>\n<p>JavaScript – Interactivity</p>\n<p>🧠 Backend</p>\n<p>Java – Core logic</p>\n<p>JDBC – DB connectivity</p>\n<p>SQL – Data storage &#x26; retrieval</p>\n<p>🗃️ Database</p>\n<p>Oracle SQL Developer</p>\n<p>🔧 Development Tools</p>\n<p>Eclipse IDE</p>\n<p>Apache Tomcat (Server)</p>\n<p>🎯 Project Purpose</p>\n<p>Students often struggle with scattered notes, slow searching, and no proper sharing system.\nEasyNotes solves this by offering a central hub for well-organized study materials, improving accessibility and collaboration.</p>\n<p>💡 Why EasyNotes?</p>\n<p>✔ Centralized note storage\n✔ Fast search &#x26; filter system\n✔ Secure uploading (only registered users)\n✔ Enhances learning &#x26; knowledge sharing\n✔ Scalable, user-friendly, and efficient</p>",
       "presentation": {
-        "overview": "Zoho Books widget",
+        "overview": "e plateform for sharing notes and access them",
         "problemStatement": null,
         "solution": null,
         "keyFeatures": [],
         "techStack": [
-          "JavaScript",
-          "CSS",
-          "HTML",
-          "Zoho Books"
+          "Java"
         ],
         "technicalHighlights": [],
         "challengesAndSolutions": []
       },
-      "updatedAt": "2026-10-19T12:35:38Z",
-      "pushedAt": "2026-10-19T12:35:34Z",
-      "createdAt": "2026-10-16T04:47:33Z",
+      "updatedAt": "2025-11-30T19:01:15Z",
+      "pushedAt": "2025-11-30T19:01:12Z",
+      "createdAt": "2025-11-30T18:51:18Z",
       "featured": false,
-      "featuredScore": 57
+      "featuredScore": 63
+    },
+    {
+      "slug": "todo-list-manager",
+      "name": "Todo-list-manager",
+      "displayName": "Todo list manager",
+      "description": " A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript   It includes advanced features like drag & drop sorting, persistent dark mode, and localStorage support.",
+      "category": "Developer Tools & Utilities",
+      "tags": [
+        "JavaScript"
+      ],
+      "languages": {
+        "JavaScript": 9216
+      },
+      "primaryLanguage": "JavaScript",
+      "githubUrl": "https://github.com/imranpathan0603/Todo-list-manager",
+      "liveDemoUrl": null,
+      "screenshots": [],
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "hasReadme": true,
+      "readmeExcerpt": "Todo-list-manager A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript It includes advanced features like drag &amp; drop sorting, persistent dark mode, and localStorage support.",
+      "readmeHtml": "<h1>Todo-list-manager</h1>\n<p>A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript   It includes advanced features like drag &#x26; drop sorting, persistent dark mode, and localStorage support.</p>\n<hr>\n<h2>Business Logic Workflow</h2>\n<p>1️⃣ User enters a task → Stored in array &#x26; localStorage<br>\n2️⃣ DOM updates the UI immediately<br>\n3️⃣ User actions (edit/delete/complete) update both array &#x26; UI<br>\n4️⃣ Drag-drop sorting also updates array and storage<br>\n5️⃣ Reload page → exact same state restored</p>\n<hr>\n<h2>Learning Outcomes</h2>\n<p>✔ Deep understanding of DOM manipulation<br>\n✔ State &#x26; UI synchronization<br>\n✔ Local storage usage<br>\n✔ Clean modular architecture<br>\n✔ Event handling (click, input, keydown, drag events)<br>\n✔ Dark mode implementation</p>\n<hr>\n<h2>Future Enhancements</h2>\n<ul>\n<li>Search tasks</li>\n<li>Sort by completed or priority</li>\n<li>Due date reminders</li>\n<li>Cloud sync with Backend/Firebase</li>\n<li>Animations for reorder &#x26; delete</li>\n<li>PWA (Installable on phone/desktop)</li>\n</ul>\n<hr>\n<h2>How to Run the Project</h2>\n<p>1️Download the project or clone it:</p>\n<pre><code class=\"language-bash\">git <span class=\"hljs-built_in\">clone</span> https://github.com/imranpathan0603/todo-list-manager.git\n</code></pre>",
+      "presentation": {
+        "overview": " A fully interactive and persistent Todo List application built using HTML, CSS, and JavaScript   It includes advanced features like drag & drop sorting, persistent dark mode, and localStorage support.",
+        "problemStatement": null,
+        "solution": "1️⃣ User enters a task → Stored in array & localStorage 2️⃣ DOM updates the UI immediately 3️⃣ User actions (edit/delete/complete) update both array & UI 4️⃣ Drag-drop sorting also updates array and storage 5️⃣ Reload page → exact same state restored ---",
+        "keyFeatures": [],
+        "techStack": [
+          "JavaScript"
+        ],
+        "technicalHighlights": [],
+        "challengesAndSolutions": []
+      },
+      "updatedAt": "2025-11-26T06:42:23Z",
+      "pushedAt": "2025-11-26T06:42:20Z",
+      "createdAt": "2025-11-24T18:26:14Z",
+      "featured": false,
+      "featuredScore": 63
     },
     {
       "slug": "apnacolorbeta-render",
@@ -658,14 +639,12 @@
       "category": "Full Stack Applications",
       "tags": [
         "Java",
-        "Dockerfile",
         "Maven",
         "Spring Boot",
         "Docker"
       ],
       "languages": {
-        "Java": 50386,
-        "Dockerfile": 606
+        "Java": 32768
       },
       "primaryLanguage": "Java",
       "githubUrl": "https://github.com/imranpathan0603/apnacolorbeta-render",
@@ -684,7 +663,6 @@
         "keyFeatures": [],
         "techStack": [
           "Java",
-          "Dockerfile",
           "Maven",
           "Spring Boot",
           "Docker"
@@ -699,53 +677,48 @@
       "pushedAt": "2025-11-26T04:50:20Z",
       "createdAt": "2025-11-25T05:40:02Z",
       "featured": false,
-      "featuredScore": 55
+      "featuredScore": 52
     },
     {
-      "slug": "chatroom",
-      "name": "chatroom",
-      "displayName": "chatroom",
-      "description": "private and public chatroom ",
-      "category": "Full Stack Applications",
+      "slug": "sales-order-creation-widget",
+      "name": "Sales_Order_Creation_widget",
+      "displayName": "Sales Order Creation widget",
+      "description": "Zoho Books widget",
+      "category": "Zoho & Business Automation",
       "tags": [
-        "Java",
         "JavaScript",
-        "CSS"
+        "Zoho Books"
       ],
       "languages": {
-        "Java": 11032,
-        "JavaScript": 8150,
-        "CSS": 2283,
-        "HTML": 361
+        "JavaScript": 1274880
       },
-      "primaryLanguage": "Java",
-      "githubUrl": "https://github.com/imranpathan0603/chatroom",
+      "primaryLanguage": "JavaScript",
+      "githubUrl": "https://github.com/imranpathan0603/Sales_Order_Creation_widget",
       "liveDemoUrl": null,
       "screenshots": [],
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "hasReadme": true,
-      "readmeExcerpt": "chatroom private and public chatroom",
-      "readmeHtml": "<h1>chatroom</h1>\n<p>private and public chatroom</p>",
+      "hasReadme": false,
+      "readmeExcerpt": null,
+      "readmeHtml": null,
       "presentation": {
-        "overview": "private and public chatroom ",
+        "overview": "Zoho Books widget",
         "problemStatement": null,
         "solution": null,
         "keyFeatures": [],
         "techStack": [
-          "Java",
           "JavaScript",
-          "CSS"
+          "Zoho Books"
         ],
         "technicalHighlights": [],
         "challengesAndSolutions": []
       },
-      "updatedAt": "2025-07-30T06:48:11Z",
-      "pushedAt": "2025-07-30T06:48:05Z",
-      "createdAt": "2025-07-30T05:42:52Z",
+      "updatedAt": "2026-10-19T12:35:38Z",
+      "pushedAt": "2026-10-19T12:35:34Z",
+      "createdAt": "2026-10-16T04:47:33Z",
       "featured": false,
-      "featuredScore": 49
+      "featuredScore": 51
     },
     {
       "slug": "ipjsonformatter",
@@ -796,7 +769,7 @@
         "HTML"
       ],
       "languages": {
-        "HTML": 83727
+        "HTML": 17408
       },
       "primaryLanguage": "HTML",
       "githubUrl": "https://github.com/imranpathan0603/sam-craft",
@@ -824,50 +797,6 @@
       "createdAt": "2026-04-19T06:55:51Z",
       "featured": false,
       "featuredScore": 48
-    },
-    {
-      "slug": "email-reply",
-      "name": "Email-Reply",
-      "displayName": "Email Reply",
-      "description": "Email Reply generator web app",
-      "category": "Backend & APIs",
-      "tags": [
-        "JavaScript",
-        "Java"
-      ],
-      "languages": {
-        "JavaScript": 5582,
-        "Java": 4712,
-        "HTML": 361,
-        "CSS": 212
-      },
-      "primaryLanguage": "JavaScript",
-      "githubUrl": "https://github.com/imranpathan0603/Email-Reply",
-      "liveDemoUrl": null,
-      "screenshots": [],
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "hasReadme": true,
-      "readmeExcerpt": "Email-Reply Email Reply generator web app",
-      "readmeHtml": "<h1>Email-Reply</h1>\n<p>Email Reply generator web app</p>",
-      "presentation": {
-        "overview": "Email Reply generator web app",
-        "problemStatement": null,
-        "solution": null,
-        "keyFeatures": [],
-        "techStack": [
-          "JavaScript",
-          "Java"
-        ],
-        "technicalHighlights": [],
-        "challengesAndSolutions": []
-      },
-      "updatedAt": "2025-07-31T12:50:57Z",
-      "pushedAt": "2025-07-31T12:50:53Z",
-      "createdAt": "2025-07-31T12:43:50Z",
-      "featured": false,
-      "featuredScore": 46
     },
     {
       "slug": "shiftbiterepo",
@@ -993,6 +922,84 @@
       "featuredScore": 44
     },
     {
+      "slug": "email-reply",
+      "name": "Email-Reply",
+      "displayName": "Email Reply",
+      "description": "Email Reply generator web app",
+      "category": "Backend & APIs",
+      "tags": [
+        "JavaScript"
+      ],
+      "languages": {
+        "JavaScript": 2515968
+      },
+      "primaryLanguage": "JavaScript",
+      "githubUrl": "https://github.com/imranpathan0603/Email-Reply",
+      "liveDemoUrl": null,
+      "screenshots": [],
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "hasReadme": true,
+      "readmeExcerpt": "Email-Reply Email Reply generator web app",
+      "readmeHtml": "<h1>Email-Reply</h1>\n<p>Email Reply generator web app</p>",
+      "presentation": {
+        "overview": "Email Reply generator web app",
+        "problemStatement": null,
+        "solution": null,
+        "keyFeatures": [],
+        "techStack": [
+          "JavaScript"
+        ],
+        "technicalHighlights": [],
+        "challengesAndSolutions": []
+      },
+      "updatedAt": "2025-07-31T12:50:57Z",
+      "pushedAt": "2025-07-31T12:50:53Z",
+      "createdAt": "2025-07-31T12:43:50Z",
+      "featured": false,
+      "featuredScore": 43
+    },
+    {
+      "slug": "chatroom",
+      "name": "chatroom",
+      "displayName": "chatroom",
+      "description": "private and public chatroom ",
+      "category": "Full Stack Applications",
+      "tags": [
+        "Java"
+      ],
+      "languages": {
+        "Java": 25391104
+      },
+      "primaryLanguage": "Java",
+      "githubUrl": "https://github.com/imranpathan0603/chatroom",
+      "liveDemoUrl": null,
+      "screenshots": [],
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "hasReadme": true,
+      "readmeExcerpt": "chatroom private and public chatroom",
+      "readmeHtml": "<h1>chatroom</h1>\n<p>private and public chatroom</p>",
+      "presentation": {
+        "overview": "private and public chatroom ",
+        "problemStatement": null,
+        "solution": null,
+        "keyFeatures": [],
+        "techStack": [
+          "Java"
+        ],
+        "technicalHighlights": [],
+        "challengesAndSolutions": []
+      },
+      "updatedAt": "2025-07-30T06:48:11Z",
+      "pushedAt": "2025-07-30T06:48:05Z",
+      "createdAt": "2025-07-30T05:42:52Z",
+      "featured": false,
+      "featuredScore": 43
+    },
+    {
       "slug": "brandpage",
       "name": "brandpage",
       "displayName": "brandpage",
@@ -1113,15 +1120,12 @@
       "category": "AI & Intelligent Systems",
       "tags": [
         "TypeScript",
-        "CSS",
         "PostgreSQL",
         "Supabase",
         "OSRM Routing"
       ],
       "languages": {
-        "TypeScript": 57219,
-        "CSS": 1455,
-        "JavaScript": 275
+        "TypeScript": 99328
       },
       "primaryLanguage": "TypeScript",
       "githubUrl": "https://github.com/imranpathan0603/tripflow-ai",
@@ -1140,7 +1144,6 @@
         "keyFeatures": [],
         "techStack": [
           "TypeScript",
-          "CSS",
           "PostgreSQL",
           "Supabase",
           "OSRM Routing"
@@ -1157,7 +1160,7 @@
       "pushedAt": "2026-08-10T05:09:02Z",
       "createdAt": "2026-08-10T05:02:09Z",
       "featured": true,
-      "featuredScore": 115
+      "featuredScore": 112
     },
     {
       "slug": "pdf-reader-function",
@@ -1176,7 +1179,7 @@
         "Zoho Creator"
       ],
       "languages": {
-        "Python": 37198589,
+        "Python": 37175877,
         "C++": 3675758,
         "C": 1659694,
         "JavaScript": 43970,
@@ -1229,7 +1232,7 @@
         ]
       },
       "updatedAt": "2026-10-09T12:29:04Z",
-      "pushedAt": "2026-12-08T18:56:53Z",
+      "pushedAt": "2026-12-12T11:13:48Z",
       "createdAt": "2026-10-09T07:22:48Z",
       "featured": true,
       "featuredScore": 110
@@ -1314,18 +1317,15 @@
       "category": "Zoho & Business Automation",
       "tags": [
         "JavaScript",
-        "CSS",
-        "HTML",
         "Express.js",
         "Zoho Embedded SDK",
         "Zoho CRM",
         "Zoho WorkDrive",
-        "Claude AI"
+        "Claude AI",
+        "jsPDF"
       ],
       "languages": {
-        "JavaScript": 68645,
-        "CSS": 13437,
-        "HTML": 9791
+        "JavaScript": 1710080
       },
       "primaryLanguage": "JavaScript",
       "githubUrl": "https://github.com/imranpathan0603/AutoMOMGeneratorForCRM",
@@ -1347,8 +1347,6 @@
         "keyFeatures": [],
         "techStack": [
           "JavaScript",
-          "CSS",
-          "HTML",
           "Express.js",
           "Zoho Embedded SDK",
           "Zoho CRM",
@@ -1432,16 +1430,11 @@
       "category": "Full Stack Applications",
       "tags": [
         "TypeScript",
-        "CSS",
-        "HTML",
         "Angular",
         "Express.js"
       ],
       "languages": {
-        "TypeScript": 83914,
-        "CSS": 51557,
-        "HTML": 37993,
-        "SCSS": 435
+        "TypeScript": 34802688
       },
       "primaryLanguage": "TypeScript",
       "githubUrl": "https://github.com/imranpathan0603/apnacolorbeta",
@@ -1460,8 +1453,6 @@
         "keyFeatures": [],
         "techStack": [
           "TypeScript",
-          "CSS",
-          "HTML",
           "Angular",
           "Express.js"
         ],
@@ -1472,13 +1463,13 @@
       "pushedAt": "2025-11-26T07:49:54Z",
       "createdAt": "2025-11-15T05:52:36Z",
       "featured": true,
-      "featuredScore": 105
+      "featuredScore": 99
     }
   ],
   "categories": [
     {
       "name": "Zoho & Business Automation",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Backend & APIs",
@@ -1515,9 +1506,9 @@
       "contentType": "Blog",
       "status": "published",
       "readingTimeMinutes": 1,
-      "source": "local-starter",
-      "sourcePath": "content/blogs/async-pdf-processing-zoho-catalyst.md",
-      "sourceUrl": null,
+      "source": "github",
+      "sourcePath": "blogs/async-pdf-processing-zoho-catalyst.md",
+      "sourceUrl": "https://github.com/imranpathan0603/portfolio-content/blob/main/blogs/async-pdf-processing-zoho-catalyst.md",
       "bodyMarkdown": "\n## Why Synchronous Parsing Breaks Down\n\nProcessing PDF attachments directly inside synchronous CRM or Creator hooks creates two reliability risks:\n\n- **Request timeouts** on multi-page PDF attachments.\n- **UI blocking** for sales users waiting for record submission to complete.\n\n## Architecture Overview (`PDF-Reader-Function`)\n\nIn **Project-Rainfall**, PDF extraction is decoupled from record creation using **Zoho Catalyst Job Functions**:\n\n| Stage | Component | Responsibility |\n|---|---|---|\n| 1. Trigger | Zoho Creator Sales Inbox | Captures incoming record + PDF attachment metadata |\n| 2. Enqueue | Catalyst Job Dispatcher | Schedules background execution without blocking the caller |\n| 3. Worker | Python Catalyst Job Function | Downloads PDF attachment, parses structured fields, updates record |\n| 4. Observability | Catalyst Logs | Tracks job status, retries, and parsing exceptions |\n\n## Takeaway\n\nTreating document parsing as an asynchronous background job makes Zoho Creator workflows resilient under real attachment workloads while keeping user interactions instant.\n",
       "bodyHtml": "<h2>Why Synchronous Parsing Breaks Down</h2>\n<p>Processing PDF attachments directly inside synchronous CRM or Creator hooks creates two reliability risks:</p>\n<ul>\n<li><strong>Request timeouts</strong> on multi-page PDF attachments.</li>\n<li><strong>UI blocking</strong> for sales users waiting for record submission to complete.</li>\n</ul>\n<h2>Architecture Overview (<code>PDF-Reader-Function</code>)</h2>\n<p>In <strong>Project-Rainfall</strong>, PDF extraction is decoupled from record creation using <strong>Zoho Catalyst Job Functions</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Component</th>\n<th>Responsibility</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Trigger</td>\n<td>Zoho Creator Sales Inbox</td>\n<td>Captures incoming record + PDF attachment metadata</td>\n</tr>\n<tr>\n<td>2. Enqueue</td>\n<td>Catalyst Job Dispatcher</td>\n<td>Schedules background execution without blocking the caller</td>\n</tr>\n<tr>\n<td>3. Worker</td>\n<td>Python Catalyst Job Function</td>\n<td>Downloads PDF attachment, parses structured fields, updates record</td>\n</tr>\n<tr>\n<td>4. Observability</td>\n<td>Catalyst Logs</td>\n<td>Tracks job status, retries, and parsing exceptions</td>\n</tr>\n</tbody>\n</table>\n<h2>Takeaway</h2>\n<p>Treating document parsing as an asynchronous background job makes Zoho Creator workflows resilient under real attachment workloads while keeping user interactions instant.</p>"
     },
@@ -1538,9 +1529,9 @@
       "contentType": "Problem Solving",
       "status": "published",
       "readingTimeMinutes": 2,
-      "source": "local-starter",
-      "sourcePath": "content/problem-solving/zoho-books-sales-order-po-reconciliation.md",
-      "sourceUrl": null,
+      "source": "github",
+      "sourcePath": "problem-solving/zoho-books-sales-order-po-reconciliation.md",
+      "sourceUrl": "https://github.com/imranpathan0603/portfolio-content/blob/main/problem-solving/zoho-books-sales-order-po-reconciliation.md",
       "bodyMarkdown": "\n## The Real-World Business Problem\n\nWhen converting a **Sales Order (SO)** into **Purchase Orders (POs)** inside Zoho Books, a single Sales Order often needs to be split across multiple vendors or fulfilled in partial batches. Without cross-document quantity reconciliation, operators can accidentally order **more units across multiple POs than the customer originally ordered**, leading to dead stock and accounting mismatches.\n\n## Engineering Approach\n\nInstead of relying on manual spreadsheet checks, the widget (`Sales-order-to-purchase-order-conversion-extention`) computes remaining purchasable quantity directly from Zoho Books records at two checkpoints:\n\n1. **Initial Load Calculation:** Fetch the Sales Order line items and all linked Purchase Orders, aggregate already-purchased quantities per item, and compute `remainingQty = orderedQty - sum(purchasedQty)`.\n2. **Pre-Submission Re-Validation:** Re-verify the latest PO totals right before creating a new Purchase Order to guard against stale UI state when multiple users edit orders concurrently.\n\n## Quantity Guard Formula\n\n```ts\nexport function computeRemainingQuantity(\n  salesOrderQty: number,\n  linkedPurchaseOrderQtys: number[]\n): number {\n  const alreadyPurchased = linkedPurchaseOrderQtys.reduce(\n    (sum, qty) => sum + Math.max(0, qty),\n    0\n  );\n  return Math.max(0, salesOrderQty - alreadyPurchased);\n}\n```\n\n## Key Lessons\n\n- **Never validate only at UI load time:** Concurrent ERP workflows require a final pre-submit check.\n- **Keep business rules transparent:** Showing ordered vs. already-purchased vs. remaining columns side by side reduces user confusion and support tickets.\n",
       "bodyHtml": "<h2>The Real-World Business Problem</h2>\n<p>When converting a <strong>Sales Order (SO)</strong> into <strong>Purchase Orders (POs)</strong> inside Zoho Books, a single Sales Order often needs to be split across multiple vendors or fulfilled in partial batches. Without cross-document quantity reconciliation, operators can accidentally order <strong>more units across multiple POs than the customer originally ordered</strong>, leading to dead stock and accounting mismatches.</p>\n<h2>Engineering Approach</h2>\n<p>Instead of relying on manual spreadsheet checks, the widget (<code>Sales-order-to-purchase-order-conversion-extention</code>) computes remaining purchasable quantity directly from Zoho Books records at two checkpoints:</p>\n<ol>\n<li><strong>Initial Load Calculation:</strong> Fetch the Sales Order line items and all linked Purchase Orders, aggregate already-purchased quantities per item, and compute <code>remainingQty = orderedQty - sum(purchasedQty)</code>.</li>\n<li><strong>Pre-Submission Re-Validation:</strong> Re-verify the latest PO totals right before creating a new Purchase Order to guard against stale UI state when multiple users edit orders concurrently.</li>\n</ol>\n<h2>Quantity Guard Formula</h2>\n<pre><code class=\"language-ts\"><span class=\"hljs-keyword\">export</span> <span class=\"hljs-keyword\">function</span> <span class=\"hljs-title function_\">computeRemainingQuantity</span>(<span class=\"hljs-params\">\n  <span class=\"hljs-attr\">salesOrderQty</span>: <span class=\"hljs-built_in\">number</span>,\n  <span class=\"hljs-attr\">linkedPurchaseOrderQtys</span>: <span class=\"hljs-built_in\">number</span>[]\n</span>): <span class=\"hljs-built_in\">number</span> {\n  <span class=\"hljs-keyword\">const</span> alreadyPurchased = linkedPurchaseOrderQtys.<span class=\"hljs-title function_\">reduce</span>(\n    <span class=\"hljs-function\">(<span class=\"hljs-params\">sum, qty</span>) =></span> sum + <span class=\"hljs-title class_\">Math</span>.<span class=\"hljs-title function_\">max</span>(<span class=\"hljs-number\">0</span>, qty),\n    <span class=\"hljs-number\">0</span>\n  );\n  <span class=\"hljs-keyword\">return</span> <span class=\"hljs-title class_\">Math</span>.<span class=\"hljs-title function_\">max</span>(<span class=\"hljs-number\">0</span>, salesOrderQty - alreadyPurchased);\n}\n</code></pre>\n<h2>Key Lessons</h2>\n<ul>\n<li><strong>Never validate only at UI load time:</strong> Concurrent ERP workflows require a final pre-submit check.</li>\n<li><strong>Keep business rules transparent:</strong> Showing ordered vs. already-purchased vs. remaining columns side by side reduces user confusion and support tickets.</li>\n</ul>"
     },
@@ -1562,9 +1553,9 @@
       "contentType": "Test Case",
       "status": "published",
       "readingTimeMinutes": 1,
-      "source": "local-starter",
-      "sourcePath": "content/test-cases/test-cases-whatsapp-connector-mcp.md",
-      "sourceUrl": null,
+      "source": "github",
+      "sourcePath": "test-cases/test-cases-whatsapp-connector-mcp.md",
+      "sourceUrl": "https://github.com/imranpathan0603/portfolio-content/blob/main/test-cases/test-cases-whatsapp-connector-mcp.md",
       "bodyMarkdown": "\n## Scope of Verification\n\nThis test matrix outlines critical reliability and security checks for a Node.js + Baileys + MCP WhatsApp bridge (`Whatsapp-Connector`).\n\n## Test Case Matrix\n\n| ID | Scenario | Input / Condition | Expected Behavior |\n|---|---|---|---|\n| `TC-01` | WebSocket Drop Recovery | Network disconnect during active session | Client triggers controlled reconnect without duplicating message archive entries |\n| `TC-02` | Idempotent Message Archiving | Same WhatsApp `message.id` delivered twice on reconnect | Store checks unique message key and skips duplicate insert |\n| `TC-03` | Malformed MCP JSON-RPC Payload | Missing `jsonrpc: \"2.0\"` or unknown `method` | Returns standard JSON-RPC `-32600` / `-32601` error without crashing Express |\n| `TC-04` | AI Copilot Timeout / Rate Limit | Gemini API returns `429` or times out | Returns graceful fallback response and logs error cleanly |\n| `TC-05` | Unauthorized Bridge Access | Request missing valid auth header / token | Rejects with `401 Unauthorized` before touching session state |\n\n## Edge-Case Principle\n\nReal-time messaging bridges fail most often during **reconnection storms** and **partial downstream AI failures**. Designing idempotent storage and explicit error envelopes prevents silent corruption.\n",
       "bodyHtml": "<h2>Scope of Verification</h2>\n<p>This test matrix outlines critical reliability and security checks for a Node.js + Baileys + MCP WhatsApp bridge (<code>Whatsapp-Connector</code>).</p>\n<h2>Test Case Matrix</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Scenario</th>\n<th>Input / Condition</th>\n<th>Expected Behavior</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>TC-01</code></td>\n<td>WebSocket Drop Recovery</td>\n<td>Network disconnect during active session</td>\n<td>Client triggers controlled reconnect without duplicating message archive entries</td>\n</tr>\n<tr>\n<td><code>TC-02</code></td>\n<td>Idempotent Message Archiving</td>\n<td>Same WhatsApp <code>message.id</code> delivered twice on reconnect</td>\n<td>Store checks unique message key and skips duplicate insert</td>\n</tr>\n<tr>\n<td><code>TC-03</code></td>\n<td>Malformed MCP JSON-RPC Payload</td>\n<td>Missing <code>jsonrpc: \"2.0\"</code> or unknown <code>method</code></td>\n<td>Returns standard JSON-RPC <code>-32600</code> / <code>-32601</code> error without crashing Express</td>\n</tr>\n<tr>\n<td><code>TC-04</code></td>\n<td>AI Copilot Timeout / Rate Limit</td>\n<td>Gemini API returns <code>429</code> or times out</td>\n<td>Returns graceful fallback response and logs error cleanly</td>\n</tr>\n<tr>\n<td><code>TC-05</code></td>\n<td>Unauthorized Bridge Access</td>\n<td>Request missing valid auth header / token</td>\n<td>Rejects with <code>401 Unauthorized</code> before touching session state</td>\n</tr>\n</tbody>\n</table>\n<h2>Edge-Case Principle</h2>\n<p>Real-time messaging bridges fail most often during <strong>reconnection storms</strong> and <strong>partial downstream AI failures</strong>. Designing idempotent storage and explicit error envelopes prevents silent corruption.</p>"
     },
@@ -1586,9 +1577,9 @@
       "contentType": "Technical Guide",
       "status": "published",
       "readingTimeMinutes": 1,
-      "source": "local-starter",
-      "sourcePath": "content/guides/map-first-travel-planner-osrm-nextjs.md",
-      "sourceUrl": null,
+      "source": "github",
+      "sourcePath": "guides/map-first-travel-planner-osrm-nextjs.md",
+      "sourceUrl": "https://github.com/imranpathan0603/portfolio-content/blob/main/guides/map-first-travel-planner-osrm-nextjs.md",
       "bodyMarkdown": "\n## Why Map-First Beats Form-First\n\nTraditional itinerary apps bury spatial context behind nested text forms. In **TripFlow AI**, the interactive map is the primary state surface—adding or reordering stops immediately updates road-snapped routes, distances, and per-stop weather.\n\n## Core Technical Decisions\n\n- **Real Road Routing via OSRM:** Instead of straight-line Haversine polylines, waypoints are routed through OSRM to return true road geometry, duration, and distance.\n- **Persistent Trips with Supabase:** Authenticated user itineraries and ordered stops are stored in Supabase Postgres so plans survive reloads and devices.\n- **Client-Only Map Boundary:** Leaflet depends on browser `window` globals; isolating map components behind client boundaries keeps Next.js SSR clean and fast.\n",
       "bodyHtml": "<h2>Why Map-First Beats Form-First</h2>\n<p>Traditional itinerary apps bury spatial context behind nested text forms. In <strong>TripFlow AI</strong>, the interactive map is the primary state surface—adding or reordering stops immediately updates road-snapped routes, distances, and per-stop weather.</p>\n<h2>Core Technical Decisions</h2>\n<ul>\n<li><strong>Real Road Routing via OSRM:</strong> Instead of straight-line Haversine polylines, waypoints are routed through OSRM to return true road geometry, duration, and distance.</li>\n<li><strong>Persistent Trips with Supabase:</strong> Authenticated user itineraries and ordered stops are stored in Supabase Postgres so plans survive reloads and devices.</li>\n<li><strong>Client-Only Map Boundary:</strong> Leaflet depends on browser <code>window</code> globals; isolating map components behind client boundaries keeps Next.js SSR clean and fast.</li>\n</ul>"
     }
@@ -1597,11 +1588,16 @@
     {
       "name": "Git & GitHub Workflows",
       "category": "DevOps & Tools",
-      "repoCount": 22,
+      "repoCount": 23,
       "evidence": [
         {
           "repoName": "PDF-Reader-Function",
           "repoSlug": "pdf-reader-function",
+          "reason": "Version-controlled repository"
+        },
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
           "reason": "Version-controlled repository"
         },
         {
@@ -1623,11 +1619,6 @@
           "repoName": "Sales_Order_Creation_widget",
           "repoSlug": "sales-order-creation-widget",
           "reason": "Version-controlled repository"
-        },
-        {
-          "repoName": "barkat_tiffin_service",
-          "repoSlug": "barkat-tiffin-service",
-          "reason": "Version-controlled repository"
         }
       ],
       "signals": [
@@ -1642,6 +1633,11 @@
         {
           "repoName": "PDF-Reader-Function",
           "repoSlug": "pdf-reader-function",
+          "reason": "JavaScript codebase"
+        },
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
           "reason": "JavaScript codebase"
         },
         {
@@ -1663,11 +1659,6 @@
           "repoName": "barkat_tiffin_service",
           "repoSlug": "barkat-tiffin-service",
           "reason": "JavaScript codebase"
-        },
-        {
-          "repoName": "ScopOfWorkForBlueprint",
-          "repoSlug": "scopofworkforblueprint",
-          "reason": "JavaScript codebase"
         }
       ],
       "signals": [
@@ -1677,11 +1668,16 @@
     {
       "name": "REST APIs & Webhooks",
       "category": "API & Integrations",
-      "repoCount": 7,
+      "repoCount": 8,
       "evidence": [
         {
           "repoName": "PDF-Reader-Function",
           "repoSlug": "pdf-reader-function",
+          "reason": "RESTful endpoints & service integration"
+        },
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
           "reason": "RESTful endpoints & service integration"
         },
         {
@@ -1703,11 +1699,6 @@
           "repoName": "AutoScopOfWork",
           "repoSlug": "autoscopofwork",
           "reason": "RESTful endpoints & service integration"
-        },
-        {
-          "repoName": "AutoMOMGeneratorForCRM",
-          "repoSlug": "automomgeneratorforcrm",
-          "reason": "RESTful endpoints & service integration"
         }
       ],
       "signals": [
@@ -1717,11 +1708,16 @@
     {
       "name": "Async Job & Modular Architecture",
       "category": "Architecture & Design",
-      "repoCount": 6,
+      "repoCount": 7,
       "evidence": [
         {
           "repoName": "PDF-Reader-Function",
           "repoSlug": "pdf-reader-function",
+          "reason": "Documented multi-module / async architecture"
+        },
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
           "reason": "Documented multi-module / async architecture"
         },
         {
@@ -1743,55 +1739,10 @@
           "repoName": "tripflow-ai",
           "repoSlug": "tripflow-ai",
           "reason": "Documented multi-module / async architecture"
-        },
-        {
-          "repoName": "Todo-list-manager",
-          "repoSlug": "todo-list-manager",
-          "reason": "Documented multi-module / async architecture"
         }
       ],
       "signals": [
         "Documented multi-module / async architecture"
-      ]
-    },
-    {
-      "name": "Java",
-      "category": "Programming Languages",
-      "repoCount": 6,
-      "evidence": [
-        {
-          "repoName": "OnlineFoodOrderingSystem",
-          "repoSlug": "onlinefoodorderingsystem",
-          "reason": "Primary repository language (Java)"
-        },
-        {
-          "repoName": "Easynotes",
-          "repoSlug": "easynotes",
-          "reason": "Primary repository language (Java)"
-        },
-        {
-          "repoName": "apnacolor",
-          "repoSlug": "apnacolor",
-          "reason": "Primary repository language (Java)"
-        },
-        {
-          "repoName": "apnacolorbeta-render",
-          "repoSlug": "apnacolorbeta-render",
-          "reason": "Primary repository language (Java)"
-        },
-        {
-          "repoName": "Email-Reply",
-          "repoSlug": "email-reply",
-          "reason": "Primary repository language (Java)"
-        },
-        {
-          "repoName": "chatroom",
-          "repoSlug": "chatroom",
-          "reason": "Primary repository language (Java)"
-        }
-      ],
-      "signals": [
-        "Primary repository language (Java)"
       ]
     },
     {
@@ -1835,38 +1786,99 @@
       ]
     },
     {
-      "name": "HTML5 & CSS3",
-      "category": "Frontend Development",
+      "name": "Java",
+      "category": "Programming Languages",
       "repoCount": 5,
       "evidence": [
         {
-          "repoName": "Sales-order-to-purchase-order-conversion-extention",
-          "repoSlug": "sales-order-to-purchase-order-conversion-extention",
-          "reason": "HTML/CSS UI templates"
-        },
-        {
-          "repoName": "Sales_Order_Creation_widget",
-          "repoSlug": "sales-order-creation-widget",
-          "reason": "HTML/CSS UI templates"
-        },
-        {
-          "repoName": "AutoMOMGeneratorForCRM",
-          "repoSlug": "automomgeneratorforcrm",
-          "reason": "HTML/CSS UI templates"
+          "repoName": "OnlineFoodOrderingSystem",
+          "repoSlug": "onlinefoodorderingsystem",
+          "reason": "Primary repository language (Java)"
         },
         {
           "repoName": "Easynotes",
           "repoSlug": "easynotes",
-          "reason": "HTML/CSS UI templates"
+          "reason": "Primary repository language (Java)"
         },
         {
-          "repoName": "apnacolorbeta",
-          "repoSlug": "apnacolorbeta",
-          "reason": "HTML/CSS UI templates"
+          "repoName": "apnacolor",
+          "repoSlug": "apnacolor",
+          "reason": "Primary repository language (Java)"
+        },
+        {
+          "repoName": "apnacolorbeta-render",
+          "repoSlug": "apnacolorbeta-render",
+          "reason": "Primary repository language (Java)"
+        },
+        {
+          "repoName": "chatroom",
+          "repoSlug": "chatroom",
+          "reason": "Primary repository language (Java)"
         }
       ],
       "signals": [
-        "HTML/CSS UI templates"
+        "Primary repository language (Java)"
+      ]
+    },
+    {
+      "name": "Input Validation & Quantity Guards",
+      "category": "Testing & Quality",
+      "repoCount": 4,
+      "evidence": [
+        {
+          "repoName": "PDF-Reader-Function",
+          "repoSlug": "pdf-reader-function",
+          "reason": "Business rule validation documented"
+        },
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
+          "reason": "Business rule validation documented"
+        },
+        {
+          "repoName": "Sales-order-to-purchase-order-conversion-extention",
+          "repoSlug": "sales-order-to-purchase-order-conversion-extention",
+          "reason": "Business rule validation documented"
+        },
+        {
+          "repoName": "Whatsapp-Connector",
+          "repoSlug": "whatsapp-connector",
+          "reason": "Business rule validation documented"
+        }
+      ],
+      "signals": [
+        "Business rule validation documented"
+      ]
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Backend Development",
+      "repoCount": 4,
+      "evidence": [
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
+          "reason": "Documented Spring Boot backend"
+        },
+        {
+          "repoName": "OnlineFoodOrderingSystem",
+          "repoSlug": "onlinefoodorderingsystem",
+          "reason": "spring-boot dependency in pom.xml"
+        },
+        {
+          "repoName": "apnacolor",
+          "repoSlug": "apnacolor",
+          "reason": "spring-boot dependency in pom.xml"
+        },
+        {
+          "repoName": "apnacolorbeta-render",
+          "repoSlug": "apnacolorbeta-render",
+          "reason": "spring-boot dependency in pom.xml"
+        }
+      ],
+      "signals": [
+        "Documented Spring Boot backend",
+        "spring-boot dependency in pom.xml"
       ]
     },
     {
@@ -1900,31 +1912,6 @@
       ]
     },
     {
-      "name": "Input Validation & Quantity Guards",
-      "category": "Testing & Quality",
-      "repoCount": 3,
-      "evidence": [
-        {
-          "repoName": "PDF-Reader-Function",
-          "repoSlug": "pdf-reader-function",
-          "reason": "Business rule validation documented"
-        },
-        {
-          "repoName": "Sales-order-to-purchase-order-conversion-extention",
-          "repoSlug": "sales-order-to-purchase-order-conversion-extention",
-          "reason": "Business rule validation documented"
-        },
-        {
-          "repoName": "Whatsapp-Connector",
-          "repoSlug": "whatsapp-connector",
-          "reason": "Business rule validation documented"
-        }
-      ],
-      "signals": [
-        "Business rule validation documented"
-      ]
-    },
-    {
       "name": "PDF & Document Engineering",
       "category": "API & Integrations",
       "repoCount": 3,
@@ -1950,28 +1937,78 @@
       ]
     },
     {
-      "name": "Spring Boot",
-      "category": "Backend Development",
+      "name": "React",
+      "category": "Frontend Development",
       "repoCount": 3,
       "evidence": [
         {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
+          "reason": "React UI components"
+        },
+        {
+          "repoName": "tripflow-ai",
+          "repoSlug": "tripflow-ai",
+          "reason": "React UI components"
+        },
+        {
           "repoName": "OnlineFoodOrderingSystem",
           "repoSlug": "onlinefoodorderingsystem",
-          "reason": "spring-boot dependency in pom.xml"
-        },
-        {
-          "repoName": "apnacolor",
-          "repoSlug": "apnacolor",
-          "reason": "spring-boot dependency in pom.xml"
-        },
-        {
-          "repoName": "apnacolorbeta-render",
-          "repoSlug": "apnacolorbeta-render",
-          "reason": "spring-boot dependency in pom.xml"
+          "reason": "React UI components"
         }
       ],
       "signals": [
-        "spring-boot dependency in pom.xml"
+        "React UI components"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Frontend Development",
+      "repoCount": 3,
+      "evidence": [
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
+          "reason": "Tailwind CSS utility styling"
+        },
+        {
+          "repoName": "tripflow-ai",
+          "repoSlug": "tripflow-ai",
+          "reason": "Tailwind CSS utility styling"
+        },
+        {
+          "repoName": "OnlineFoodOrderingSystem",
+          "repoSlug": "onlinefoodorderingsystem",
+          "reason": "Tailwind CSS utility styling"
+        }
+      ],
+      "signals": [
+        "Tailwind CSS utility styling"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "repoCount": 3,
+      "evidence": [
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
+          "reason": "TypeScript codebase"
+        },
+        {
+          "repoName": "tripflow-ai",
+          "repoSlug": "tripflow-ai",
+          "reason": "TypeScript codebase"
+        },
+        {
+          "repoName": "apnacolorbeta",
+          "repoSlug": "apnacolorbeta",
+          "reason": "TypeScript codebase"
+        }
+      ],
+      "signals": [
+        "TypeScript codebase"
       ]
     },
     {
@@ -2041,6 +2078,26 @@
       ]
     },
     {
+      "name": "Next.js",
+      "category": "Frontend Development",
+      "repoCount": 2,
+      "evidence": [
+        {
+          "repoName": "portfolio",
+          "repoSlug": "portfolio",
+          "reason": "Next.js App Router framework"
+        },
+        {
+          "repoName": "tripflow-ai",
+          "repoSlug": "tripflow-ai",
+          "reason": "Next.js App Router framework"
+        }
+      ],
+      "signals": [
+        "Next.js App Router framework"
+      ]
+    },
+    {
       "name": "PostgreSQL / Supabase",
       "category": "Databases",
       "repoCount": 2,
@@ -2058,66 +2115,6 @@
       ],
       "signals": [
         "PostgreSQL / Supabase backend"
-      ]
-    },
-    {
-      "name": "React",
-      "category": "Frontend Development",
-      "repoCount": 2,
-      "evidence": [
-        {
-          "repoName": "tripflow-ai",
-          "repoSlug": "tripflow-ai",
-          "reason": "React UI components"
-        },
-        {
-          "repoName": "OnlineFoodOrderingSystem",
-          "repoSlug": "onlinefoodorderingsystem",
-          "reason": "React UI components"
-        }
-      ],
-      "signals": [
-        "React UI components"
-      ]
-    },
-    {
-      "name": "Tailwind CSS",
-      "category": "Frontend Development",
-      "repoCount": 2,
-      "evidence": [
-        {
-          "repoName": "tripflow-ai",
-          "repoSlug": "tripflow-ai",
-          "reason": "Tailwind CSS utility styling"
-        },
-        {
-          "repoName": "OnlineFoodOrderingSystem",
-          "repoSlug": "onlinefoodorderingsystem",
-          "reason": "Tailwind CSS utility styling"
-        }
-      ],
-      "signals": [
-        "Tailwind CSS utility styling"
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "category": "Programming Languages",
-      "repoCount": 2,
-      "evidence": [
-        {
-          "repoName": "tripflow-ai",
-          "repoSlug": "tripflow-ai",
-          "reason": "TypeScript codebase"
-        },
-        {
-          "repoName": "apnacolorbeta",
-          "repoSlug": "apnacolorbeta",
-          "reason": "TypeScript codebase"
-        }
-      ],
-      "signals": [
-        "TypeScript codebase"
       ]
     },
     {
@@ -2181,6 +2178,21 @@
       ]
     },
     {
+      "name": "HTML5 & CSS3",
+      "category": "Frontend Development",
+      "repoCount": 1,
+      "evidence": [
+        {
+          "repoName": "Sales-order-to-purchase-order-conversion-extention",
+          "repoSlug": "sales-order-to-purchase-order-conversion-extention",
+          "reason": "HTML/CSS UI templates"
+        }
+      ],
+      "signals": [
+        "HTML/CSS UI templates"
+      ]
+    },
+    {
       "name": "Model Context Protocol (MCP)",
       "category": "AI & Intelligent Systems",
       "repoCount": 1,
@@ -2208,21 +2220,6 @@
       ],
       "signals": [
         "MySQL relational schema"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "category": "Frontend Development",
-      "repoCount": 1,
-      "evidence": [
-        {
-          "repoName": "tripflow-ai",
-          "repoSlug": "tripflow-ai",
-          "reason": "Next.js App Router framework"
-        }
-      ],
-      "signals": [
-        "Next.js App Router framework"
       ]
     },
     {
@@ -2284,6 +2281,11 @@
             "reason": "JavaScript codebase"
           },
           {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
+            "reason": "JavaScript codebase"
+          },
+          {
             "repoName": "Sales-order-to-purchase-order-conversion-extention",
             "repoSlug": "sales-order-to-purchase-order-conversion-extention",
             "reason": "JavaScript codebase"
@@ -2302,11 +2304,6 @@
             "repoName": "barkat_tiffin_service",
             "repoSlug": "barkat-tiffin-service",
             "reason": "JavaScript codebase"
-          },
-          {
-            "repoName": "ScopOfWorkForBlueprint",
-            "repoSlug": "scopofworkforblueprint",
-            "reason": "JavaScript codebase"
           }
         ],
         "signals": [
@@ -2316,7 +2313,7 @@
       {
         "name": "Java",
         "category": "Programming Languages",
-        "repoCount": 6,
+        "repoCount": 5,
         "evidence": [
           {
             "repoName": "OnlineFoodOrderingSystem",
@@ -2339,11 +2336,6 @@
             "reason": "Primary repository language (Java)"
           },
           {
-            "repoName": "Email-Reply",
-            "repoSlug": "email-reply",
-            "reason": "Primary repository language (Java)"
-          },
-          {
             "repoName": "chatroom",
             "repoSlug": "chatroom",
             "reason": "Primary repository language (Java)"
@@ -2356,8 +2348,13 @@
       {
         "name": "TypeScript",
         "category": "Programming Languages",
-        "repoCount": 2,
+        "repoCount": 3,
         "evidence": [
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
+            "reason": "TypeScript codebase"
+          },
           {
             "repoName": "tripflow-ai",
             "repoSlug": "tripflow-ai",
@@ -2433,8 +2430,13 @@
       {
         "name": "Spring Boot",
         "category": "Backend Development",
-        "repoCount": 3,
+        "repoCount": 4,
         "evidence": [
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
+            "reason": "Documented Spring Boot backend"
+          },
           {
             "repoName": "OnlineFoodOrderingSystem",
             "repoSlug": "onlinefoodorderingsystem",
@@ -2452,6 +2454,7 @@
           }
         ],
         "signals": [
+          "Documented Spring Boot backend",
           "spring-boot dependency in pom.xml"
         ]
       },
@@ -2488,45 +2491,15 @@
     ],
     "Frontend Development": [
       {
-        "name": "HTML5 & CSS3",
-        "category": "Frontend Development",
-        "repoCount": 5,
-        "evidence": [
-          {
-            "repoName": "Sales-order-to-purchase-order-conversion-extention",
-            "repoSlug": "sales-order-to-purchase-order-conversion-extention",
-            "reason": "HTML/CSS UI templates"
-          },
-          {
-            "repoName": "Sales_Order_Creation_widget",
-            "repoSlug": "sales-order-creation-widget",
-            "reason": "HTML/CSS UI templates"
-          },
-          {
-            "repoName": "AutoMOMGeneratorForCRM",
-            "repoSlug": "automomgeneratorforcrm",
-            "reason": "HTML/CSS UI templates"
-          },
-          {
-            "repoName": "Easynotes",
-            "repoSlug": "easynotes",
-            "reason": "HTML/CSS UI templates"
-          },
-          {
-            "repoName": "apnacolorbeta",
-            "repoSlug": "apnacolorbeta",
-            "reason": "HTML/CSS UI templates"
-          }
-        ],
-        "signals": [
-          "HTML/CSS UI templates"
-        ]
-      },
-      {
         "name": "React",
         "category": "Frontend Development",
-        "repoCount": 2,
+        "repoCount": 3,
         "evidence": [
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
+            "reason": "React UI components"
+          },
           {
             "repoName": "tripflow-ai",
             "repoSlug": "tripflow-ai",
@@ -2545,8 +2518,13 @@
       {
         "name": "Tailwind CSS",
         "category": "Frontend Development",
-        "repoCount": 2,
+        "repoCount": 3,
         "evidence": [
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
+            "reason": "Tailwind CSS utility styling"
+          },
           {
             "repoName": "tripflow-ai",
             "repoSlug": "tripflow-ai",
@@ -2560,6 +2538,26 @@
         ],
         "signals": [
           "Tailwind CSS utility styling"
+        ]
+      },
+      {
+        "name": "Next.js",
+        "category": "Frontend Development",
+        "repoCount": 2,
+        "evidence": [
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
+            "reason": "Next.js App Router framework"
+          },
+          {
+            "repoName": "tripflow-ai",
+            "repoSlug": "tripflow-ai",
+            "reason": "Next.js App Router framework"
+          }
+        ],
+        "signals": [
+          "Next.js App Router framework"
         ]
       },
       {
@@ -2578,18 +2576,18 @@
         ]
       },
       {
-        "name": "Next.js",
+        "name": "HTML5 & CSS3",
         "category": "Frontend Development",
         "repoCount": 1,
         "evidence": [
           {
-            "repoName": "tripflow-ai",
-            "repoSlug": "tripflow-ai",
-            "reason": "Next.js App Router framework"
+            "repoName": "Sales-order-to-purchase-order-conversion-extention",
+            "repoSlug": "sales-order-to-purchase-order-conversion-extention",
+            "reason": "HTML/CSS UI templates"
           }
         ],
         "signals": [
-          "Next.js App Router framework"
+          "HTML/CSS UI templates"
         ]
       }
     ],
@@ -2706,11 +2704,16 @@
       {
         "name": "REST APIs & Webhooks",
         "category": "API & Integrations",
-        "repoCount": 7,
+        "repoCount": 8,
         "evidence": [
           {
             "repoName": "PDF-Reader-Function",
             "repoSlug": "pdf-reader-function",
+            "reason": "RESTful endpoints & service integration"
+          },
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
             "reason": "RESTful endpoints & service integration"
           },
           {
@@ -2731,11 +2734,6 @@
           {
             "repoName": "AutoScopOfWork",
             "repoSlug": "autoscopofwork",
-            "reason": "RESTful endpoints & service integration"
-          },
-          {
-            "repoName": "AutoMOMGeneratorForCRM",
-            "repoSlug": "automomgeneratorforcrm",
             "reason": "RESTful endpoints & service integration"
           }
         ],
@@ -2840,11 +2838,16 @@
       {
         "name": "Git & GitHub Workflows",
         "category": "DevOps & Tools",
-        "repoCount": 22,
+        "repoCount": 23,
         "evidence": [
           {
             "repoName": "PDF-Reader-Function",
             "repoSlug": "pdf-reader-function",
+            "reason": "Version-controlled repository"
+          },
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
             "reason": "Version-controlled repository"
           },
           {
@@ -2865,11 +2868,6 @@
           {
             "repoName": "Sales_Order_Creation_widget",
             "repoSlug": "sales-order-creation-widget",
-            "reason": "Version-controlled repository"
-          },
-          {
-            "repoName": "barkat_tiffin_service",
-            "repoSlug": "barkat-tiffin-service",
             "reason": "Version-controlled repository"
           }
         ],
@@ -2903,11 +2901,16 @@
       {
         "name": "Input Validation & Quantity Guards",
         "category": "Testing & Quality",
-        "repoCount": 3,
+        "repoCount": 4,
         "evidence": [
           {
             "repoName": "PDF-Reader-Function",
             "repoSlug": "pdf-reader-function",
+            "reason": "Business rule validation documented"
+          },
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
             "reason": "Business rule validation documented"
           },
           {
@@ -2930,11 +2933,16 @@
       {
         "name": "Async Job & Modular Architecture",
         "category": "Architecture & Design",
-        "repoCount": 6,
+        "repoCount": 7,
         "evidence": [
           {
             "repoName": "PDF-Reader-Function",
             "repoSlug": "pdf-reader-function",
+            "reason": "Documented multi-module / async architecture"
+          },
+          {
+            "repoName": "portfolio",
+            "repoSlug": "portfolio",
             "reason": "Documented multi-module / async architecture"
           },
           {
@@ -2956,11 +2964,6 @@
             "repoName": "tripflow-ai",
             "repoSlug": "tripflow-ai",
             "reason": "Documented multi-module / async architecture"
-          },
-          {
-            "repoName": "Todo-list-manager",
-            "repoSlug": "todo-list-manager",
-            "reason": "Documented multi-module / async architecture"
           }
         ],
         "signals": [
@@ -2971,11 +2974,11 @@
   },
   "syncStatus": {
     "mode": "live-github",
-    "lastSyncedAt": "2026-12-11T18:56:48.689Z",
-    "githubRateRemaining": 1,
+    "lastSyncedAt": "2026-12-12T20:07:35.773Z",
+    "githubRateRemaining": 0,
     "githubRateLimit": 60,
-    "contentSource": "local-starter-content",
-    "contentRepoSlug": null,
+    "contentSource": "github-content-repo",
+    "contentRepoSlug": "imranpathan0603/portfolio-content",
     "warnings": []
   }
 }

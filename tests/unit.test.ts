@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { parseContentMarkdown } from "../src/lib/content/markdown";
+import { syncContentRepository } from "../src/lib/content/sync";
+import { GitHubClient } from "../src/lib/github/client";
 import { transformRepoToProject } from "../src/lib/projects/extractor";
 import { deriveSkillsFromRepositories } from "../src/lib/skills/extractor";
 import { getPortfolioData } from "../src/lib/portfolio/service";
@@ -184,6 +186,56 @@ test("GitHub API failure degrades gracefully without crashing the portfolio", as
     assert.ok(data.profile.name.includes("Imran"));
     assert.ok(data.articles.length >= 4, "Local starter articles still load");
     assert.equal(data.syncStatus.mode, "snapshot-fallback");
+  } finally {
+    globalThis.fetch = originalFetch;
+    cacheStore.clear();
+  }
+});
+
+test("Empty Markdown placeholder files are ignored cleanly", async () => {
+  const result = await parseContentMarkdown("", {
+    source: "github",
+    sourcePath: "blogs/test.md",
+    sourceUrl: "https://github.com/imranpathan0603/portfolio-content/blob/main/blogs/test.md",
+  });
+  assert.equal(result, null);
+});
+
+test("Content sync falls back to raw content-index.json when GitHub REST API is rate-limited", async () => {
+  cacheStore.clear();
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = (async (input: RequestInfo | URL) => {
+    const url = String(input);
+    if (url.includes("api.github.com")) {
+      return new Response(JSON.stringify({ message: "rate limit" }), {
+        status: 403,
+        headers: { "x-ratelimit-remaining": "0" },
+      });
+    }
+    if (url.endsWith("/content-index.json")) {
+      return new Response(JSON.stringify({ files: ["blogs/hello.md"] }), {
+        status: 200,
+      });
+    }
+    if (url.endsWith("/blogs/hello.md")) {
+      return new Response(
+        `---\ntitle: "Raw Fallback Blog"\nslug: "raw-fallback-blog"\ncontentType: "Blog"\nstatus: "published"\n---\nHello world`,
+        { status: 200 }
+      );
+    }
+    return new Response("Not Found", { status: 404 });
+  }) as typeof fetch;
+
+  try {
+    const client = new GitHubClient(undefined, 300);
+    const res = await syncContentRepository(client, {
+      contentRepo: "imranpathan0603/portfolio-content",
+      contentBranch: "main",
+      contentPath: "",
+    });
+    assert.equal(res.contentSource, "github-content-repo");
+    assert.equal(res.articles.length, 1);
+    assert.equal(res.articles[0].slug, "raw-fallback-blog");
   } finally {
     globalThis.fetch = originalFetch;
     cacheStore.clear();

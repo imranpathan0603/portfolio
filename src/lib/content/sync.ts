@@ -11,6 +11,10 @@ interface GitTreeResponse {
   }>;
 }
 
+interface ContentIndexManifest {
+  files: string[];
+}
+
 async function listLocalMarkdownFiles(dir: string, baseDir: string): Promise<string[]> {
   try {
     const entries = await fs.readdir(dir, { withFileTypes: true });
@@ -28,6 +32,44 @@ async function listLocalMarkdownFiles(dir: string, baseDir: string): Promise<str
   } catch {
     return [];
   }
+}
+
+function filterMarkdownPaths(paths: string[], contentPath: string): string[] {
+  const prefix = contentPath
+    ? `${contentPath.replace(/^\/|\/$/g, "")}/`
+    : "";
+
+  return paths.filter(
+    (p) =>
+      /\.mdx?$/i.test(p) &&
+      p.toLowerCase() !== "readme.md" &&
+      !p.split("/").some((seg) => seg.startsWith("_")) &&
+      (!prefix || p.startsWith(prefix))
+  );
+}
+
+async function fetchMarkdownFilesFromRaw(
+  client: GitHubClient,
+  contentRepo: string,
+  contentBranch: string,
+  mdFiles: string[]
+): Promise<ContentArticle[]> {
+  const parsed = await Promise.all(
+    mdFiles.map(async (filePath) => {
+      const rawUrl = `https://raw.githubusercontent.com/${contentRepo}/${contentBranch}/${filePath}`;
+      const raw = await client.fetchRawText(rawUrl);
+      if (!raw) return null;
+      return parseContentMarkdown(raw, {
+        source: "github",
+        sourcePath: filePath,
+        sourceUrl: `https://github.com/${contentRepo}/blob/${contentBranch}/${filePath}`,
+      });
+    })
+  );
+
+  return parsed
+    .filter((a): a is ContentArticle => a !== null)
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }
 
 export async function syncContentRepository(
@@ -51,37 +93,17 @@ export async function syncContentRepository(
         )}?recursive=1`
       );
 
-      const prefix = options.contentPath
-        ? `${options.contentPath.replace(/^\/|\/$/g, "")}/`
-        : "";
-
-      const mdFiles = tree.tree
-        .filter(
-          (item) =>
-            item.type === "blob" &&
-            /\.mdx?$/i.test(item.path) &&
-            item.path.toLowerCase() !== "readme.md" &&
-            !item.path.split("/").some((seg) => seg.startsWith("_")) &&
-            (!prefix || item.path.startsWith(prefix))
-        )
-        .map((item) => item.path);
-
-      const parsed = await Promise.all(
-        mdFiles.map(async (filePath) => {
-          const rawUrl = `https://raw.githubusercontent.com/${options.contentRepo}/${options.contentBranch}/${filePath}`;
-          const raw = await client.fetchRawText(rawUrl);
-          if (!raw) return null;
-          return parseContentMarkdown(raw, {
-            source: "github",
-            sourcePath: filePath,
-            sourceUrl: `https://github.com/${options.contentRepo}/blob/${options.contentBranch}/${filePath}`,
-          });
-        })
+      const mdFiles = filterMarkdownPaths(
+        tree.tree.filter((item) => item.type === "blob").map((item) => item.path),
+        options.contentPath
       );
 
-      const articles = parsed
-        .filter((a): a is ContentArticle => a !== null)
-        .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+      const articles = await fetchMarkdownFilesFromRaw(
+        client,
+        options.contentRepo,
+        options.contentBranch,
+        mdFiles
+      );
 
       return {
         articles,
@@ -89,6 +111,31 @@ export async function syncContentRepository(
         contentRepoSlug: options.contentRepo,
       };
     } catch (err) {
+      try {
+        const indexRaw = await client.fetchRawText(
+          `https://raw.githubusercontent.com/${options.contentRepo}/${options.contentBranch}/content-index.json`
+        );
+        if (indexRaw) {
+          const manifest = JSON.parse(indexRaw) as ContentIndexManifest;
+          if (Array.isArray(manifest.files)) {
+            const mdFiles = filterMarkdownPaths(manifest.files, options.contentPath);
+            const articles = await fetchMarkdownFilesFromRaw(
+              client,
+              options.contentRepo,
+              options.contentBranch,
+              mdFiles
+            );
+            return {
+              articles,
+              contentSource: "github-content-repo",
+              contentRepoSlug: options.contentRepo,
+            };
+          }
+        }
+      } catch {
+        // Proceed to local starter fallback
+      }
+
       const message =
         err instanceof Error ? err.message : "Failed to read remote content repo";
       const localArticles = await loadLocalStarterContent();
